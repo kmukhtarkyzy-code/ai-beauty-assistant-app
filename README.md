@@ -87,16 +87,6 @@ DFD-дегі 2.0 процесі 12 аптадағы Sequence сценарийі�
 | 06 Өнімді тексеру | Т5 | `products`, `ingredients`, `product_ingredients` | `barcode`, `name`, `brand`, `suitable_skin_type`, `is_irritant` |
 | 07 Таңдаулылар | Т6 | `favorites`, `products` | `user_id`, `product_id`, `added_at`, `name`, `brand` |
 
-### Сәйкестік кестесі
 
-| Экран | Талап | Кесте | Бағандар |
-|---|---|---|---|
-| 01 Кіру / тіркелу | Т1 | users | email, password_hash |
-| 02 Басты бет | Т4, Т6 | skin_analyses | analysis_date, status |
-| 03 Бьюти-профиль | Т1 | skin_profiles | full_name, age, skin_type, allergies, birth_date |
-| 04 Бет суретін түсіру | Т2 | skin_analyses | photo_url, status |
-| 05 Талдау нәтижесі | Т3, Т4 | skin_analyses | skin_type, moisture, issues, analysis_date, status |
-| 06 Өнімді тексеру | Т5 | products | barcode, name, ingredients |
-| 07 Таңдаулылар | Т6 | favorites, products | product_id, saved_date, name, brand |
 
 
