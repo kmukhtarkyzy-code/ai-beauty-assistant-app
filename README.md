@@ -49,3 +49,34 @@
 | D7 | product_ingredients (M:N products — ingredients) | `product_ingredients` |
 
 DFD-дегі 2.0 процесі 12 аптадағы Sequence сценарийіне («Бет терісін ЖИ-талдау және ұсыныс алу») сәйкес келеді.
+## Интерфейс
+
+- Навигация диаграммасы: [navigation.png](docs/ui/navigation.png) ([.drawio](docs/ui/navigation.drawio))
+- Экрандар: [01-login](docs/ui/screens/01-login.png), [02-home](docs/ui/screens/02-home.png), [03-profile-form](docs/ui/screens/03-profile-form.png), [04-scan-photo](docs/ui/screens/04-scan-photo.png), [05-analysis-result](docs/ui/screens/05-analysis-result.png), [06-product-check](docs/ui/screens/06-product-check.png), [07-favorites](docs/ui/screens/07-favorites.png)
+- Бағалау: [evaluation.md](docs/ui/evaluation.md)
+
+### Түстер (5 түс)
+
+| Мақсаты | Түс | HEX |
+|---|---|---|
+| Негізгі (тақырып, батырма) | күлгін | #6B4E9B |
+| Фон, мәтін | ақ / қара-сұр | #FFFFFF / #222222 |
+| status = pending | сары | #F9A825 |
+| status = completed (approved) | жасыл | #2E7D32 |
+| status = failed (rejected), қате хабарламасы | қызыл | #D32F2F |
+
+> ⚠ status мәндерін schema.sql-дегі нақты мәндерге ауыстырыңыз.
+
+### Сәйкестік кестесі
+
+| Экран | Талап | Кесте | Бағандар |
+|---|---|---|---|
+| 01 Кіру / тіркелу | Т1 | users | email, password_hash |
+| 02 Басты бет | Т4, Т6 | skin_analyses | analysis_date, status |
+| 03 Бьюти-профиль | Т1 | skin_profiles | full_name, age, skin_type, allergies, birth_date |
+| 04 Бет суретін түсіру | Т2 | skin_analyses | photo_url, status |
+| 05 Талдау нәтижесі | Т3, Т4 | skin_analyses | skin_type, moisture, issues, analysis_date, status |
+| 06 Өнімді тексеру | Т5 | products | barcode, name, ingredients |
+| 07 Таңдаулылар | Т6 | favorites, products | product_id, saved_date, name, brand |
+
+> ⚠ Кесте және баған атаулары — болжам. schema.sql-мен салыстырып түзетіңіз.
