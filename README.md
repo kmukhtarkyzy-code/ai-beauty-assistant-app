@@ -55,14 +55,7 @@ DFD-дегі 2.0 процесі 12 аптадағы Sequence сценарийі�
 - Экрандар: [01-login](docs/ui/screens/01-login.png), [02-home](docs/ui/screens/02-home.png), [03-profile-form](docs/ui/screens/03-profile-form.png), [04-scan-photo](docs/ui/screens/04-scan-photo.png), [05-analysis-result](docs/ui/screens/05-analysis-result.png), [06-product-check](docs/ui/screens/06-product-check.png), [07-favorites](docs/ui/screens/07-favorites.png)
 - Бағалау: [evaluation.md](docs/ui/evaluation.md)
 
-### Түстер (5 түс)
 
-| Мақсаты | Түс | HEX |
-| :--- | :--- | :--- |
-| Негізгі (тақырып, батырма) | күлгін | `#6B4E9B` |
-| Фон, мәтін | ақ / қара-сұр | `#FFFFFF` / `#222222` |
-| `status = success` | жасыл | `#2E7D32` |
-| `status = failed`, қате хабарламасы | қызыл | `#D32F2F` |
 
 ### Сәйкестік кестесі
 
