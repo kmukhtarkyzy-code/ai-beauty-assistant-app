@@ -52,20 +52,17 @@ DFD-дегі 2.0 процесі 12 аптадағы Sequence сценарийі�
 ## Интерфейс
 
 
-
 ### Навигация және экран макеттері
 
-* [Навигация диаграммасы](docs/ui/navigation.png) ([drawio](docs/ui/navigation.drawio))
-* [01. Кіру / тіркелу экраны](docs/ui/screens/01-login.png) ([drawio](docs/ui/screens/01-login.drawio))
-* [02. Басты бет](docs/ui/screens/02-home.png) ([drawio](docs/ui/screens/02-home.drawio))
-* [03. Бьюти-профиль формасы](docs/ui/screens/03-profile-form.png) ([drawio](docs/ui/screens/03-profile-form.drawio))
-* [04. Бет суретін түсіру](docs/ui/screens/04-scan-photo.png) ([drawio](docs/ui/screens/04-scan-photo.drawio))
-* [05. ЖИ-талдау нәтижесі](docs/ui/screens/05-analysis-result.png) ([drawio](docs/ui/screens/05-analysis-result.drawio))
-* [06. Өнімді тексеру](docs/ui/screens/06-product-check.png) ([drawio](docs/ui/screens/06-product-check.drawio))
-* [07. Таңдаулылар тізімі](docs/ui/screens/07-favorites.png) ([drawio](docs/ui/screens/07-favorites.drawio))
-* [Интерфейсті бағалау есебі](docs/ui/evaluation.md)
-
-### Сәйкестік кестесі
+- [Навигация диаграммасы](docs/ui/navigation.png) ([drawio](docs/ui/navigation.drawio))
+- [01. Кіру / тіркелу экраны](docs/ui/screens/01-login.png) ([drawio](docs/ui/screens/01-login.drawio))
+- [02. Басты бет](docs/ui/screens/02-home.png) ([drawio](docs/ui/screens/02-home.drawio))
+- [03. Бьюти-профиль формасы](docs/ui/screens/03-profile-form.png) ([drawio](docs/ui/screens/03-profile-form.drawio))
+- [04. Бет суретін түсіру](docs/ui/screens/04-scan-photo.png) ([drawio](docs/ui/screens/04-scan-photo.drawio))
+- [05. ЖИ-талдау нәтижесі](docs/ui/screens/05-analysis-result.png) ([drawio](docs/ui/screens/05-analysis-result.drawio))
+- [06. Өнімді тексеру](docs/ui/screens/06-product-check.png) ([drawio](docs/ui/screens/06-product-check.drawio))
+- [07. Таңдаулылар тізімі](docs/ui/screens/07-favorites.png) ([drawio](docs/ui/screens/07-favorites.drawio))
+- [Интерфейсті бағалау есебі](docs/ui/evaluation.md)
 
 ### Түстер палитрасы және `status` мәндерінің түстер кестесі
 
@@ -83,12 +80,10 @@ DFD-дегі 2.0 процесі 12 аптадағы Sequence сценарийі�
 | :--- | :--- | :--- | :--- |
 | 01 Кіру / тіркелу | Т1 | `users` | `email`, `password_hash`, `full_name`, `role` |
 | 02 Басты бет | Т4, Т6 | `skin_analyses` | `analyzed_at`, `status` |
-| 03 Бьюти-профиль | Т1 | `users` | `full_name`, `birth_year`, `reminder_time` |
+| 03 Бьюти-профиль | Т1 | `users` | `full_name`, `email`, `birth_year`, `reminder_time` |
 | 04 Бет суретін түсіру | Т2 | `skin_analyses` | `user_id`, `photo_path`, `status` |
 | 05 Талдау нәтижесі | Т3, Т4 | `skin_analyses`, `recommendations`, `products` | `skin_type`, `hydration_level`, `acne_level`, `pigmentation_level`, `wrinkle_level`, `routine_time`, `step_order` |
 | 06 Өнімді тексеру | Т5 | `products`, `ingredients`, `product_ingredients` | `barcode`, `name`, `brand`, `suitable_skin_type`, `is_irritant` |
 | 07 Таңдаулылар | Т6 | `favorites`, `products` | `user_id`, `product_id`, `added_at`, `name`, `brand` |
-
-
 
 
