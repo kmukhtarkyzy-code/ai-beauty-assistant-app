@@ -84,6 +84,6 @@ DFD-дегі 2.0 процесі 12 аптадағы Sequence сценарийі�
 | 04 Бет суретін түсіру | Т2 | `skin_analyses` | `user_id`, `photo_path`, `status` |
 | 05 Талдау нәтижесі | Т3, Т4 | `skin_analyses`, `recommendations`, `products` | `skin_type`, `hydration_level`, `acne_level`, `pigmentation_level`, `wrinkle_level`, `routine_time`, `step_order` |
 | 06 Өнімді тексеру | Т5 | `products`, `ingredients`, `product_ingredients` | `barcode`, `name`, `brand`, `suitable_skin_type`, `is_irritant` |
-| 07 Таңдаулылар | Т6 | `favorites`, `products` | `user_id`, `product_id`, `added_at`, `name`, `brand` |
+| 07 Таңдаулылар | Т6 | `favorites`, `products` | `user_id`, `product_id`, `added_at`, `name`, `brand` 
 
 
