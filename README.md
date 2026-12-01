@@ -51,22 +51,31 @@
 DFD-дегі 2.0 процесі 12 аптадағы Sequence сценарийіне («Бет терісін ЖИ-талдау және ұсыныс алу») сәйкес келеді.
 ## Интерфейс
 
-- Навигация диаграммасы: [navigation.png](docs/ui/navigation.png) ([.drawio](docs/ui/navigation.drawio))
-- Экрандар: [01-login](docs/ui/screens/01-login.png), [02-home](docs/ui/screens/02-home.png), [03-profile-form](docs/ui/screens/03-profile-form.png), [04-scan-photo](docs/ui/screens/04-scan-photo.png), [05-analysis-result](docs/ui/screens/05-analysis-result.png), [06-product-check](docs/ui/screens/06-product-check.png), [07-favorites](docs/ui/screens/07-favorites.png)
-- Бағалау: [evaluation.md](docs/ui/evaluation.md)
 
 
+### Навигация және экран макеттері
+
+* [Навигация диаграммасы](docs/ui/navigation.png) ([drawio](docs/ui/navigation.drawio))
+* [01. Кіру / тіркелу экраны](docs/ui/screens/01-login.png) ([drawio](docs/ui/screens/01-login.drawio))
+* [02. Басты бет](docs/ui/screens/02-home.png) ([drawio](docs/ui/screens/02-home.drawio))
+* [03. Бьюти-профиль формасы](docs/ui/screens/03-profile-form.png) ([drawio](docs/ui/screens/03-profile-form.drawio))
+* [04. Бет суретін түсіру](docs/ui/screens/04-scan-photo.png) ([drawio](docs/ui/screens/04-scan-photo.drawio))
+* [05. ЖИ-талдау нәтижесі](docs/ui/screens/05-analysis-result.png) ([drawio](docs/ui/screens/05-analysis-result.drawio))
+* [06. Өнімді тексеру](docs/ui/screens/06-product-check.png) ([drawio](docs/ui/screens/06-product-check.drawio))
+* [07. Таңдаулылар тізімі](docs/ui/screens/07-favorites.png) ([drawio](docs/ui/screens/07-favorites.drawio))
+* [Интерфейсті бағалау есебі](docs/ui/evaluation.md)
 
 ### Сәйкестік кестесі
 
-### Түстер (5 түс)
+### Түстер палитрасы және `status` мәндерінің түстер кестесі
 
-| Мақсаты | Түс | HEX |
+| Түс атауы | HEX коды | Қолданылу мақсаты / `schema.sql` `status` мәні |
 | :--- | :--- | :--- |
-| Негізгі (тақырып, батырма) | күлгін | `#6B4E9B` |
-| Фон, мәтін | ақ / қара-сұр | `#FFFFFF` / `#222222` |
-| `status = success` | жасыл | `#2E7D32` |
-| `status = failed`, қате хабарламасы | қызыл | `#D32F2F` |
+| Күлгін (Primary) | `#6B4E9B` | Негізгі әрекет батырмалары мен экран тақырыптары |
+| Ақ (Background) | `#FFFFFF` | Негізгі экран фоны және енгізу өрістері |
+| Қара-сұр (Text) | `#222222` | Негізгі мәтіндер мен сипаттамалар |
+| Жасыл (Success) | `#2E7D32` | `skin_analyses.status = 'success'` (Сәтті аяқталған ЖИ-талдау) |
+| Қызыл (Danger) | `#D32F2F` | `skin_analyses.status = 'failed'` (Сәтсіз талдау) және форманы тексеру қателері |
 
 ### Сәйкестік кестесі
 
